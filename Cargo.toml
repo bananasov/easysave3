@@ -1,0 +1,17 @@
+[package]
+name = "easysave3"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+aes = "0.8.4"
+anyhow = "1.0.102"
+cbc = { version = "0.1.2", features = ["alloc"] }
+pbkdf2 = "0.12.2"
+rand = "0.10.1"
+serde = { version = "1.0.228", features = ["derive"], optional = true }
+sha1 = "0.10.6"
+thiserror = "2.0.18"
+
+[features]
+serde = ["dep:serde"]
